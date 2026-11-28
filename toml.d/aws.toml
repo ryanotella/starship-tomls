@@ -20,3 +20,4 @@ style = 'bold yellow'
 format = '[$symbol ($output )(\($region\) )]($style)'
 
 ignore_timeout = true
+

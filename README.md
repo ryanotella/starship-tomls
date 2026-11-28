@@ -2,6 +2,10 @@
 
 Farewell Powerlevel10k :(
 
+## Usage
+
+Run `just update` to combine the TOML fragments into `~/.config/starship.toml`.
+
 
 ## Icons/Fonts
 
